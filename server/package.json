@@ -12,6 +12,7 @@
     "seed": "tsx --env-file=../.env src/seed.ts",
     "seed:iwd": "tsx --env-file=../.env src/seed-iwd.ts",
     "seed:appsec": "tsx --env-file=../.env src/seed-appsec.ts",
+    "seed:plan-de-vol": "tsx --env-file=../.env src/seed-plan-de-vol.ts",
     "seed:genius": "tsx --env-file=../.env src/seed-genius.ts",
     "seed:genius-rbac": "tsx --env-file=../.env src/seed-genius-rbac.ts",
     "test": "vitest run",
